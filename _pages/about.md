@@ -42,8 +42,8 @@ My research interest includes speech security, speaker and language recognition,
 # Teaching
 - COMSCI311, Computer Networks, DKU undergraduate course,2026
 - COMSCI101, Introduction to Computer Science, DKU undergraduate course,2026
-- COMSCI302, Computer Vison, DKU undergraduate course,2025
-- ECE590K, Programing and Data Structures for Machine Learning, Duke master course,2025
+- COMSCI302, Computer Vison, DKU undergraduate course,2025,2026
+- ECE590K, Programing and Data Structures for Machine Learning, Duke master course,2025,2026
 - AAI3001, Deep Learning and Computer Vision, SIT undergraduate course,2024
 - INF2008, Machine Learning, SIT undergraduate course, 2025
 
@@ -55,8 +55,10 @@ My research interest includes speech security, speaker and language recognition,
 - 2024-2026 MOE AcRF Tier 1 (R-R13-A405-0005): User-centric Personalized Voice Protection, Budget: 150K SGD.
 - 2025-2026 Division of Natural and Applied Sciences (DNAS) Interdisciplinary Seed Grants: A User-Centered study of Privacy Perceptions and mitigation in Multimodal Large Language Model Interactions.
 - 2026-2027 DKU-Duke Collaborative Scholarship Grant: Enhancing Automated Programming Assessment for University Education: Large Language Model-Powered Evaluation, Integrity Analysis, and Adaptive Learning Support.
-- 2026–2027 Duke Provost's Fund
-- 2026 Kunshan S&T Association Young Science and Technology Talent Support Program
+- 2026–2027 Duke Provost's Fund.
+- 2026 DKU Summer Research Program.
+- 2026 Kunshan S&T Association Young Science and Technology Talent Support Program.
+- 2026-2029 Kunshan Shuangchuang Innovative Leading Talent Program.
 
 
 <span class='anchor' id='patent-and-License-as-the-first-author'></span>
@@ -66,14 +68,17 @@ My research interest includes speech security, speaker and language recognition,
 
 <span class='anchor' id='academic-activities'></span>
 # Academic Activities
-- Organizer: VoicePrivacy Challenge 2026, 2024 and 2022, Attacker Challenge at ICASSP 2025.
-- Session chair: ICASSP 2024, INTERSPEECH 2023, ISCSLP 2022.
-- Reviewer: IEEE TASLP, IEEE TPAMI, IEEE SPL, CSL, ICASSP, INTERSPEECH, etc.
+- Organizer: VoicePrivacy Challenge 2026, 2024 and 2022, Attacker Challenge at ICASSP 2025, INTERSPEECH 2027.
+- Session chair: SLT 2026, ICASSP 2024, INTERSPEECH 2023, ISCSLP 2022.
+- Reviewer: IEEE TASLP, IEEE TPAMI, IEEE SPL, CSL, ICASSP, INTERSPEECH, SLT, etc.
 
 
 
 <span class='anchor' id='publication'></span>
 # Publication
+**2027**
+- [Restorable Multilingual Voice Anonymization via Audio Watermarking](https://arxiv.org/abs/2611.28863), Haoyuan Zheng, Guang Hua, **Xiaoxiao Miao**, *AAAI Audio-AAAI2 workshop*, 2027.
+- [Missed, Unheeded, Overread:Diagnosing andMitigating Contextual Safety FailuresinSpeech Language Model](), Runchu Wu, **Xiaoxiao Miao**, *AAAI Audio-AAAI2 workshop*, 2027.
 
 **2026**
 - [Voice Anonymization Made Simple: Training-Free Anonymization with Projected Classifier-Free Guidance](https://arxiv.org/abs/2610.08276), Xiang Shi, Han Zhu, Ming Li, **Xiaoxiao Miao**, *IEEE SLT*, 2026.
@@ -152,7 +157,7 @@ My research interest includes speech security, speaker and language recognition,
 <span class='anchor' id='award'></span>
 # Award
 - ECE excellence in teaching award, 2026
-- Outstanding reviewer award in INTERSPEECH, 2023
+- Outstanding reviewer award in INTERSPEECH, 2023, 2026
 - Best paper nomination award in Odyssey, 2022
 - The 2th place in MGB-5 challenge - Fine-grained Arabic Dialect Identification, ASRU, 2019
 - Merit Student of University Chinese Academy of Science, 2018
